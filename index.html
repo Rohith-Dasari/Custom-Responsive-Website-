@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Grid System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Custom Responsive Grid</h1>
+  <button class="theme-toggle" onclick="toggleTheme()">Light/Dark Mode</button>
+  <button class="theme-toggle" onclick="setWheatTheme()">Wheat Theme</button>
+
+  <div class="row">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card">
+        <img src="https://picsum.photos/400/200?random=1" alt="Random Image">
+        <div class="card-body">
+          <h3>Card 1</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel dui vel lacus.</p>
+          <button>Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card">
+        <img src="https://picsum.photos/400/200?random=2" alt="Random Image">
+        <div class="card-body">
+          <h3>Card 2</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel dui vel lacus.</p>
+          <button>Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card">
+        <img src="https://picsum.photos/400/200?random=3" alt="Random Image">
+        <div class="card-body">
+          <h3>Card 3</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel dui vel lacus.</p>
+          <button>Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card">
+        <img src="https://picsum.photos/400/200?random=4" alt="Random Image">
+        <div class="card-body">
+          <h3>Card 4</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel dui vel lacus.</p>
+          <button>Read More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      html.dataset.theme = html.dataset.theme === "light" ? "dark" : "light";
+    }
+    function setWheatTheme() {
+      const html = document.documentElement;
+      html.dataset.theme = "wheat";
+    }
+  </script>
+</body>
+</html>
